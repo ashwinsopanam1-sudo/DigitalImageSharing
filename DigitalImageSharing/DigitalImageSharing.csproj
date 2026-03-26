@@ -1,0 +1,606 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{57AE2548-B227-461C-9D98-0A127D7C893F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DigitalImageSharing</RootNamespace>
+    <AssemblyName>DigitalImageSharing</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminAddBankBanager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminAddBankBanager.Designer.cs">
+      <DependentUpon>AdminAddBankBanager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminAddBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminAddBranch.Designer.cs">
+      <DependentUpon>AdminAddBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminAddServiceProvider.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminAddServiceProvider.Designer.cs">
+      <DependentUpon>AdminAddServiceProvider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminDeleteBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDeleteBranch.Designer.cs">
+      <DependentUpon>AdminDeleteBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminDeleteServiceProvider.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDeleteServiceProvider.Designer.cs">
+      <DependentUpon>AdminDeleteServiceProvider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminHome.Designer.cs">
+      <DependentUpon>AdminHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminReplyMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminReplyMessage.Designer.cs">
+      <DependentUpon>AdminReplyMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminSendMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminSendMessage.Designer.cs">
+      <DependentUpon>AdminSendMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminUpdateBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminUpdateBranch.Designer.cs">
+      <DependentUpon>AdminUpdateBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewBankManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewBankManager.Designer.cs">
+      <DependentUpon>AdminViewBankManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewServiceProvider.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewServiceProvider.Designer.cs">
+      <DependentUpon>AdminViewServiceProvider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminViewTranascationbyaccno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminViewTranascationbyaccno.Designer.cs">
+      <DependentUpon>AdminViewTranascationbyaccno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BankManagerHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BankManagerHome.Designer.cs">
+      <DependentUpon>BankManagerHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BaseConnection.cs" />
+    <Compile Include="Captcha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Captcha.designer.cs">
+      <DependentUpon>Captcha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Crypto.cs" />
+    <Compile Include="CryptorEngine.cs" />
+    <Compile Include="CustomerHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerHome.Designer.cs">
+      <DependentUpon>CustomerHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerProfile.Designer.cs">
+      <DependentUpon>CustomerProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSendMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerSendMessage.Designer.cs">
+      <DependentUpon>CustomerSendMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerTransferAmount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerTransferAmount.Designer.cs">
+      <DependentUpon>CustomerTransferAmount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerViewMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerViewMessage.Designer.cs">
+      <DependentUpon>CustomerViewMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerViewTranscation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerViewTranscation.Designer.cs">
+      <DependentUpon>CustomerViewTranscation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DBConnection.cs" />
+    <Compile Include="DiscreteCosineTransform2D.cs" />
+    <Compile Include="ExtracterLoadImages.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtracterLoadImages.Designer.cs">
+      <DependentUpon>ExtracterLoadImages.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExtractFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtractFile.Designer.cs">
+      <DependentUpon>ExtractFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExtractorRetrieveShares.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExtractorRetrieveShares.Designer.cs">
+      <DependentUpon>ExtractorRetrieveShares.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FileCreation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FileCreation.designer.cs">
+      <DependentUpon>FileCreation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper.cs" />
+    <Compile Include="HistogramaDesenat.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="HomeSender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomeSender.Designer.cs">
+      <DependentUpon>HomeSender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImageHandler.cs" />
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerAddXML.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerAddXML.Designer.cs">
+      <DependentUpon>ManagerAddXML.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerApproveRequest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerApproveRequest.Designer.cs">
+      <DependentUpon>ManagerApproveRequest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerApproveTranscation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerApproveTranscation.Designer.cs">
+      <DependentUpon>ManagerApproveTranscation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerApproveUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerApproveUser.Designer.cs">
+      <DependentUpon>ManagerApproveUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerDailyTranscation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerDailyTranscation.Designer.cs">
+      <DependentUpon>ManagerDailyTranscation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerDeleteUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerDeleteUser.Designer.cs">
+      <DependentUpon>ManagerDeleteUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerDepositAmount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerDepositAmount.Designer.cs">
+      <DependentUpon>ManagerDepositAmount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerReg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerReg.Designer.cs">
+      <DependentUpon>ManagerReg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerReplyMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerReplyMessage.Designer.cs">
+      <DependentUpon>ManagerReplyMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerSearchTranscationbyAccountno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerSearchTranscationbyAccountno.Designer.cs">
+      <DependentUpon>ManagerSearchTranscationbyAccountno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerSendMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerSendMessage.Designer.cs">
+      <DependentUpon>ManagerSendMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagerWithrdrawCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagerWithrdrawCustomer.Designer.cs">
+      <DependentUpon>ManagerWithrdrawCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MangerSendFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MangerSendFile.Designer.cs">
+      <DependentUpon>MangerSendFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyLogs.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Registration.designer.cs">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SenderAddOrginalImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SenderAddOrginalImage.Designer.cs">
+      <DependentUpon>SenderAddOrginalImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SenderEmbeddingImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SenderEmbeddingImage.Designer.cs">
+      <DependentUpon>SenderEmbeddingImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SenderNaturalImageSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SenderNaturalImageSelection.Designer.cs">
+      <DependentUpon>SenderNaturalImageSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Server.cs" />
+    <Compile Include="Servers.cs" />
+    <Compile Include="ServiceProviderHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiceProviderHome.Designer.cs">
+      <DependentUpon>ServiceProviderHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SocketsFileTransfer.cs" />
+    <Compile Include="SPReceiveMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SPReceiveMessage.Designer.cs">
+      <DependentUpon>SPReceiveMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpSendMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpSendMessage.Designer.cs">
+      <DependentUpon>SpSendMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpSendRequest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpSendRequest.Designer.cs">
+      <DependentUpon>SpSendRequest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SteganographyHelper.cs" />
+    <EmbeddedResource Include="AdminAddBankBanager.resx">
+      <DependentUpon>AdminAddBankBanager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminAddBranch.resx">
+      <DependentUpon>AdminAddBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminAddServiceProvider.resx">
+      <DependentUpon>AdminAddServiceProvider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminDeleteBranch.resx">
+      <DependentUpon>AdminDeleteBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminDeleteServiceProvider.resx">
+      <DependentUpon>AdminDeleteServiceProvider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminHome.resx">
+      <DependentUpon>AdminHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminReplyMessage.resx">
+      <DependentUpon>AdminReplyMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminSendMessage.resx">
+      <DependentUpon>AdminSendMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminUpdateBranch.resx">
+      <DependentUpon>AdminUpdateBranch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewBankManager.resx">
+      <DependentUpon>AdminViewBankManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewServiceProvider.resx">
+      <DependentUpon>AdminViewServiceProvider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminViewTranascationbyaccno.resx">
+      <DependentUpon>AdminViewTranascationbyaccno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BankManagerHome.resx">
+      <DependentUpon>BankManagerHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Captcha.resx">
+      <DependentUpon>Captcha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerHome.resx">
+      <DependentUpon>CustomerHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerProfile.resx">
+      <DependentUpon>CustomerProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerSendMessage.resx">
+      <DependentUpon>CustomerSendMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerTransferAmount.resx">
+      <DependentUpon>CustomerTransferAmount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerViewMessage.resx">
+      <DependentUpon>CustomerViewMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerViewTranscation.resx">
+      <DependentUpon>CustomerViewTranscation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtracterLoadImages.resx">
+      <DependentUpon>ExtracterLoadImages.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtractFile.resx">
+      <DependentUpon>ExtractFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtractorRetrieveShares.resx">
+      <DependentUpon>ExtractorRetrieveShares.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FileCreation.resx">
+      <DependentUpon>FileCreation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HistogramaDesenat.resx">
+      <DependentUpon>HistogramaDesenat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomeSender.resx">
+      <DependentUpon>HomeSender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerAddXML.resx">
+      <DependentUpon>ManagerAddXML.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerApproveRequest.resx">
+      <DependentUpon>ManagerApproveRequest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerApproveTranscation.resx">
+      <DependentUpon>ManagerApproveTranscation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerApproveUser.resx">
+      <DependentUpon>ManagerApproveUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerDailyTranscation.resx">
+      <DependentUpon>ManagerDailyTranscation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerDeleteUser.resx">
+      <DependentUpon>ManagerDeleteUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerDepositAmount.resx">
+      <DependentUpon>ManagerDepositAmount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerReg.resx">
+      <DependentUpon>ManagerReg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerReplyMessage.resx">
+      <DependentUpon>ManagerReplyMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerSearchTranscationbyAccountno.resx">
+      <DependentUpon>ManagerSearchTranscationbyAccountno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerSendMessage.resx">
+      <DependentUpon>ManagerSendMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManagerWithrdrawCustomer.resx">
+      <DependentUpon>ManagerWithrdrawCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MangerSendFile.resx">
+      <DependentUpon>MangerSendFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Registration.resx">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SenderAddOrginalImage.resx">
+      <DependentUpon>SenderAddOrginalImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SenderEmbeddingImage.resx">
+      <DependentUpon>SenderEmbeddingImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SenderNaturalImageSelection.resx">
+      <DependentUpon>SenderNaturalImageSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiceProviderHome.resx">
+      <DependentUpon>ServiceProviderHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SPReceiveMessage.resx">
+      <DependentUpon>SPReceiveMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpSendMessage.resx">
+      <DependentUpon>SpSendMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpSendRequest.resx">
+      <DependentUpon>SpSendRequest.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\G1_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\G1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGO1 copy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\5ddfe6e690645a2eb2915d0fdee3bc2be6afa6b3e819cda04013cb53755d992d_large copy.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jj.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled-1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\5ddfe6e690645a2eb2915d0fdee3bc2be6afa6b3e819cda04013cb53755d992d_large copy_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\right_round.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shutdown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\123.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bank-vector-1110535.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
